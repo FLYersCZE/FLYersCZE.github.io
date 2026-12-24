@@ -1066,11 +1066,7 @@
   html.demo #loginBtn, html.demo #trophyBtn, html.demo #onRooms, html.demo #onMain > .mode-sec, html.demo #onQuick,
   html.demo .on-row:has([data-onset="priv"]){ display:none !important; }
   html.demo #onMain{ justify-content:flex-start; }
-  .title-foot a.demo-full{ display:inline-flex; flex-direction:column; align-items:center; gap:1px; margin-top:8px; padding:5px 16px 6px;
-    border:2px solid rgba(255,210,74,.75); border-radius:999px; background:rgba(0,0,0,.25); text-decoration:none; line-height:1.15; }
-  .title-foot a.demo-full b{ color:#ffd24a; font-size:14px; font-weight:900; letter-spacing:.02em; }
-  .title-foot a.demo-full small{ color:#b9b4e6; font-size:11px; font-weight:600; }
-  .title-foot a.demo-full:active{ transform:translateY(1px); }
+  .title-foot .demo-full{ display:block; margin-top:4px; }
   .demo-cap{ display:flex; justify-content:center; margin-top:6px; min-height:0; }
 </style>
 </head>
@@ -1146,8 +1142,8 @@
     <p class="title-note" id="onlineNote" aria-live="polite"></p>
     <button class="back-btn" type="button" id="onBack"><img data-img="icon-back.png" alt="←"><span data-i18n="back">Zpět</span></button>
   </div>
-  <p class="title-foot"><span data-i18n="visit">Navštivte naši stránku</span> <a href="https://flyerscze.github.io/" target="_blank" rel="noopener">FLYers Games</a>. <span class="site-ver">ver. demo 1.02</span>
-    <a class="demo-full" href="https://flyerscze.github.io/cornix/" target="_blank" rel="noopener"><b data-i18n="demo_full">▶ Plná verze Cornix</b><small data-i18n="demo_full_sub">se žebříčky a online hrou</small></a></p>
+  <p class="title-foot"><span data-i18n="visit">Navštivte naši stránku</span> <a href="https://flyerscze.github.io/" target="_blank" rel="noopener">FLYers Games</a>. <span class="site-ver">ver. demo 1.03</span>
+    <span class="demo-full"><a href="https://flyerscze.github.io/cornix/" target="_blank" rel="noopener" data-i18n="demo_full">Plná verze</a> <span data-i18n="demo_full_sub">se žebříčky a online hrou →</span></span></p>
 </section>
 
 <section class="login-modal" id="loginModal" hidden role="dialog" aria-modal="true" aria-labelledby="loginTitle">
@@ -1371,7 +1367,7 @@
   <div class="offer" id="offer"></div>
 
   <footer class="site-foot">
-    <p><span data-i18n="visit">Navštivte naši stránku</span> <a href="https://flyerscze.github.io/" target="_blank" rel="noopener">FLYers Games</a>. <span class="site-ver">ver. demo 1.02</span></p>
+    <p><span data-i18n="visit">Navštivte naši stránku</span> <a href="https://flyerscze.github.io/" target="_blank" rel="noopener">FLYers Games</a>. <span class="site-ver">ver. demo 1.03</span></p>
   </footer>
 
 </div>
@@ -1515,7 +1511,7 @@
       so_timeup:"Čas vypršel!", so_arc_text:"Skóre <b>{s}</b>.", so_arc_best:"Rekord: <b>{s}</b>",
       so_daily_done:"Denní hádanka hotová!", so_daily_played:"Dnešní hádanku už máte za sebou.", so_daily_again:"Nová hádanka bude zítra.",
       so_daily_title:"Denní hádanka {d}",
-      share_text:"Cornix – denní hádanka {d}: {t}, chyby: {n}", restart_note:"Změny pravidel začnou novou hru po zavření nastavení.", demo_full:"▶ Plná verze Cornix", demo_full_sub:"se žebříčky a online hrou", demo_connecting:"Připojuji online…", demo_online_off:"Online hra teď není dostupná. Offline režimy fungují.", demo_opp:"Soupeř", lb_duel:"Online duel", lb_duel_empty:"Zatím nikdo nemá 5 odehraných duelů. Do žebříčku se dostaneš po 5 duelech.", lb_duel_need:"Do žebříčku ti chybí ještě {n} duel(y).", pl_games:"hra|hry|her", pl_wins:"výhra|výhry|výher", pl_losses:"prohra|prohry|proher", pl_draws:"remíza|remízy|remíz", st_duels:"Online duely", st_duel_pct:"Úspěšnost", st_duel_wl:"Bilance duelů", ai_q_title:"Nikdo se nepřipojil", ai_q:"Chceš hrát proti počítači? 🤖", ai_l1:"Lehký", ai_l2:"Střední", ai_l3:"Těžký", ai_wait:"Čekat dál", ai_note:"Hra proti počítači se nepočítá do žebříčků.", ai_name:"🤖 Počítač – {l}", ai_you:"Ty", ai_won:"Vyhrál počítač", on_wait_clock:"Čekáš {t} s", tut_title:"Jak se hraje", tut_skip:"Přeskočit", tut_try:"Vyzkoušet návod", tut_short:"Návod", tut_next:"Dál", tut_pick:"Nejdřív klepni na <b>dílek</b> dole.",
+      share_text:"Cornix – denní hádanka {d}: {t}, chyby: {n}", restart_note:"Změny pravidel začnou novou hru po zavření nastavení.", demo_full:"Plná verze", demo_full_sub:"se žebříčky a online hrou →", demo_connecting:"Připojuji online…", demo_online_off:"Online hra teď není dostupná. Offline režimy fungují.", demo_opp:"Soupeř", lb_duel:"Online duel", lb_duel_empty:"Zatím nikdo nemá 5 odehraných duelů. Do žebříčku se dostaneš po 5 duelech.", lb_duel_need:"Do žebříčku ti chybí ještě {n} duel(y).", pl_games:"hra|hry|her", pl_wins:"výhra|výhry|výher", pl_losses:"prohra|prohry|proher", pl_draws:"remíza|remízy|remíz", st_duels:"Online duely", st_duel_pct:"Úspěšnost", st_duel_wl:"Bilance duelů", ai_q_title:"Nikdo se nepřipojil", ai_q:"Chceš hrát proti počítači? 🤖", ai_l1:"Lehký", ai_l2:"Střední", ai_l3:"Těžký", ai_wait:"Čekat dál", ai_note:"Hra proti počítači se nepočítá do žebříčků.", ai_name:"🤖 Počítač – {l}", ai_you:"Ty", ai_won:"Vyhrál počítač", on_wait_clock:"Čekáš {t} s", tut_title:"Jak se hraje", tut_skip:"Přeskočit", tut_try:"Vyzkoušet návod", tut_short:"Návod", tut_next:"Dál", tut_pick:"Nejdřív klepni na <b>dílek</b> dole.",
       tut_1a:"Klepni na <b>dílek</b> dole.", tut_1b:"Rohy dílku musí mít <b>stejné barvy</b> jako body kolem prázdného pole. Klepni na dílek znovu – <b>otočí se</b>.", tut_1c:"Sedí! Teď klepni na <b>prázdné pole</b>.", tut_1d:"Skvěle! Za správně položený dílek je <b>+1 bod</b>.", tut_1e:"Barvy v rozích nesedí. Klepni na dílek a <b>otáčej</b> ho.",
       tut_2a:"Jeden dílek pasuje, druhý ne. Vyber ten <b>správný</b>.", tut_2b:"Teď klepni na <b>prázdné pole</b>.", tut_2d:"Výborně! Kdo položí víc dílků, <b>vyhrává</b>. Hodně štěstí!", tut_2e:"Tenhle nesedí – chyba se <b>trestá</b>. Zkus ten druhý.", fx_streak:"Série ×{n}!", dr_title:"Pravidla Denní hádanky", dr_tries:"Pokusů", dr_note:"Pravidla jsou pevná a pro všechny hráče stejná, aby se výsledky daly porovnat.", ready:"Připravte se!", ready_q:"Připraven?", yes:"Ano", no:"Ne", waiting:"Čeká se na soupeře…", rotate:"Otočte telefon na výšku", visit:"Navštivte naši stránku",
       play:"Hrát", howto:"Pravidla", login:"Přihlásit", choose:"Vyber režim hry", back:"Zpět",
@@ -1595,7 +1591,7 @@
       so_timeup:"Time is up!", so_arc_text:"Score <b>{s}</b>.", so_arc_best:"Best: <b>{s}</b>",
       so_daily_done:"Daily puzzle solved!", so_daily_played:"You have already played today's puzzle.", so_daily_again:"A new puzzle comes tomorrow.",
       so_daily_title:"Daily puzzle {d}",
-      share_text:"Cornix – daily puzzle {d}: {t}, errors: {n}", restart_note:"Rule changes start a new game when you close the settings.", demo_full:"▶ Full version of Cornix", demo_full_sub:"with leaderboards and online play", demo_connecting:"Connecting online…", demo_online_off:"Online play is not available right now. Offline modes work.", demo_opp:"Opponent", lb_duel:"Online duel", lb_duel_empty:"Nobody has played 5 duels yet. You join the leaderboard after 5 duels.", lb_duel_need:"{n} more duel(s) to join the leaderboard.", pl_games:"game|games", pl_wins:"win|wins", pl_losses:"loss|losses", pl_draws:"draw|draws", st_duels:"Online duels", st_duel_pct:"Win rate", st_duel_wl:"Duel record", ai_q_title:"Nobody joined", ai_q:"Play against the computer? 🤖", ai_l1:"Easy", ai_l2:"Medium", ai_l3:"Hard", ai_wait:"Keep waiting", ai_note:"Games against the computer don't count for the leaderboards.", ai_name:"🤖 Computer – {l}", ai_you:"You", ai_won:"The computer wins", on_wait_clock:"Waiting {t} s", tut_title:"How to play", tut_skip:"Skip", tut_try:"Try the tutorial", tut_short:"Tutorial", tut_next:"Next", tut_pick:"First tap a <b>tile</b> below.",
+      share_text:"Cornix – daily puzzle {d}: {t}, errors: {n}", restart_note:"Rule changes start a new game when you close the settings.", demo_full:"Full version", demo_full_sub:"with leaderboards and online play →", demo_connecting:"Connecting online…", demo_online_off:"Online play is not available right now. Offline modes work.", demo_opp:"Opponent", lb_duel:"Online duel", lb_duel_empty:"Nobody has played 5 duels yet. You join the leaderboard after 5 duels.", lb_duel_need:"{n} more duel(s) to join the leaderboard.", pl_games:"game|games", pl_wins:"win|wins", pl_losses:"loss|losses", pl_draws:"draw|draws", st_duels:"Online duels", st_duel_pct:"Win rate", st_duel_wl:"Duel record", ai_q_title:"Nobody joined", ai_q:"Play against the computer? 🤖", ai_l1:"Easy", ai_l2:"Medium", ai_l3:"Hard", ai_wait:"Keep waiting", ai_note:"Games against the computer don't count for the leaderboards.", ai_name:"🤖 Computer – {l}", ai_you:"You", ai_won:"The computer wins", on_wait_clock:"Waiting {t} s", tut_title:"How to play", tut_skip:"Skip", tut_try:"Try the tutorial", tut_short:"Tutorial", tut_next:"Next", tut_pick:"First tap a <b>tile</b> below.",
       tut_1a:"Tap the <b>tile</b> below.", tut_1b:"The tile's corners must have the <b>same colours</b> as the dots around the empty field. Tap the tile again – <b>it rotates</b>.", tut_1c:"It fits! Now tap the <b>empty field</b>.", tut_1d:"Great! A correctly placed tile gives <b>+1 point</b>.", tut_1e:"The corner colours don't match. Tap the tile and <b>rotate</b> it.",
       tut_2a:"One tile fits, the other doesn't. Pick the <b>right one</b>.", tut_2b:"Now tap the <b>empty field</b>.", tut_2d:"Well done! Whoever places more tiles <b>wins</b>. Good luck!", tut_2e:"That one doesn't fit – mistakes are <b>punished</b>. Try the other one.", fx_streak:"Streak ×{n}!", dr_title:"Daily puzzle rules", dr_tries:"Attempts", dr_note:"The rules are fixed and the same for every player, so results can be compared.", ready:"Get ready!", ready_q:"Ready?", yes:"Yes", no:"No", waiting:"Waiting for opponent…", rotate:"Please turn your phone upright", visit:"Visit our website",
       play:"Play", howto:"How to play", login:"Login", choose:"Choose a game mode", back:"Back",
