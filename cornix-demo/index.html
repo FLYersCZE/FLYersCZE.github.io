@@ -1099,6 +1099,7 @@
     <hr class="mode-sep">
     <button class="big-btn green mode" type="button" id="onlineBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="8.5" r="3.4" fill="currentColor"/><circle cx="16.5" cy="9" r="3" fill="currentColor"/><path d="M1.5 20c.6-3.8 3.3-5.8 7-5.8s6.4 2 7 5.8zM14 14.4c3.9-.6 7.4 1.2 8.3 5.6h-5.1c-.4-2.4-1.5-4.3-3.2-5.6z" fill="currentColor"/></svg><span class="mode-txt"><b>Online Duel</b><small data-i18n="online_sub">Proti soupeři přes internet</small></span><em class="off-badge">ONLINE</em></button>
     <p class="title-note" id="titleNote" aria-live="polite"></p>
+    <div class="demo-cap" id="demoCap" hidden></div>
     <button class="back-btn" type="button" id="backBtn"><img data-img="icon-back.png" alt="←"><span data-i18n="back">Zpět</span></button>
   </div>
   <div class="title-menu" id="titleSolo" hidden>
@@ -1141,9 +1142,8 @@
     <p class="title-note" id="onlineNote" aria-live="polite"></p>
     <button class="back-btn" type="button" id="onBack"><img data-img="icon-back.png" alt="←"><span data-i18n="back">Zpět</span></button>
   </div>
-  <p class="title-foot"><span data-i18n="visit">Navštivte naši stránku</span> <a href="https://flyerscze.github.io/" target="_blank" rel="noopener">FLYers Games</a>. <span class="site-ver">ver. demo 1.00</span>
+  <p class="title-foot"><span data-i18n="visit">Navštivte naši stránku</span> <a href="https://flyerscze.github.io/" target="_blank" rel="noopener">FLYers Games</a>. <span class="site-ver">ver. demo 1.01</span>
     <a class="demo-full" href="https://flyerscze.github.io/cornix/" target="_blank" rel="noopener" data-i18n="demo_full">Plná verze se žebříčky a online hrou →</a></p>
-  <div class="demo-cap" id="demoCap" hidden></div>
 </section>
 
 <section class="login-modal" id="loginModal" hidden role="dialog" aria-modal="true" aria-labelledby="loginTitle">
@@ -1367,7 +1367,7 @@
   <div class="offer" id="offer"></div>
 
   <footer class="site-foot">
-    <p><span data-i18n="visit">Navštivte naši stránku</span> <a href="https://flyerscze.github.io/" target="_blank" rel="noopener">FLYers Games</a>. <span class="site-ver">ver. demo 1.00</span></p>
+    <p><span data-i18n="visit">Navštivte naši stránku</span> <a href="https://flyerscze.github.io/" target="_blank" rel="noopener">FLYers Games</a>. <span class="site-ver">ver. demo 1.01</span></p>
   </footer>
 
 </div>
@@ -3112,10 +3112,6 @@
     setSoloMode(null);
     document.querySelector('[data-vs="1"]').click();
     hideTitle();
-  });
-  document.getElementById("onlineBtn").addEventListener("click", function(){
-    tone(330,.1,0,"sine",.07);
-    titleNote.textContent = T("online_soon");
   });
   document.getElementById("menuBtn").addEventListener("click", function(){ setSettings(false); showTitle(); });
 
